@@ -1,0 +1,241 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ambika | Bio-data</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #f8f7ff;
+            color: #25213b;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: white;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #7655d8;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin-left: 25px;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #7655d8;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 45px auto;
+            padding: 40px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 35px rgba(70,50,120,0.10);
+        }
+
+        h1 {
+            text-align: center;
+            color: #7655d8;
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        .profile {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .profile img {
+            width: 160px;
+            height: 190px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center top;
+            border: 5px solid #eee9ff;
+        }
+
+        .profile h2 {
+            color: #7655d8;
+            margin-top: 12px;
+        }
+
+        .profile p {
+            color: #777;
+            margin-top: 5px;
+        }
+
+        section {
+            margin-top: 30px;
+        }
+
+        section h2 {
+            color: #7655d8;
+            font-size: 21px;
+            border-bottom: 2px solid #eee9ff;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+
+        .details p {
+            padding: 10px 5px;
+            border-bottom: 1px solid #f0edf7;
+            line-height: 1.7;
+            color: #625b78;
+        }
+
+        .details strong {
+            display: inline-block;
+            width: 190px;
+            color: #25213b;
+        }
+
+        ul {
+            padding-left: 25px;
+            color: #625b78;
+            line-height: 2;
+        }
+
+        footer {
+            text-align: center;
+            padding: 22px;
+            background: white;
+            color: #777;
+        }
+
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .container {
+                margin: 20px;
+                padding: 25px;
+            }
+
+            .details strong {
+                display: block;
+                width: auto;
+            }
+
+            .profile img {
+                width: 145px;
+                height: 175px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">MyIdentity.</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="biodata.html">Bio-data</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <h1>MY BIO-DATA</h1>
+
+        <div class="profile">
+            <img src="myphoto.jpg" alt="Ambika Photo">
+
+            <h2>Ambika Pujari</h2>
+
+            <p>Computer Science Engineering Student</p>
+        </div>
+
+        <section>
+            <h2>Personal Information</h2>
+
+            <div class="details">
+                <p><strong>Full Name:</strong> Ambika Pujari</p>
+                <p><strong>Date of Birth:</strong> 23/08/2006</p>
+                <p><strong>Gender:</strong> Female</p>
+                <p><strong>Nationality:</strong> Indian</p>
+                <p><strong>Religion:</strong> Hindu Hugar</p>
+                <p><strong>Languages Known:</strong> Kannada, English, Hindi</p>
+                <p><strong>Marital Status:</strong> Unmarried</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Family Details</h2>
+
+            <div class="details">
+                <p><strong>Father's Name:</strong> Rajendra Pujari</p>
+                <p><strong>Mother's Name:</strong> Jayashree Pujari</p>
+                <p><strong>Siblings:</strong> 1 Brother</p>
+                <p><strong>Brother's Name:</strong> Ujwal Pujari</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Hobbies</h2>
+            <ul>
+                <li>Drawing</li>
+                <li>Playing Games</li>
+                <li>Listening to Music</li>
+                <li>Learning New Technologies</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Technical Interests</h2>
+            <ul>
+                <li>Programming</li>
+                <li>Web Development</li>
+                <li>Artificial Intelligence</li>
+                <li>Learning New Technologies</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Address</h2>
+
+            <div class="details">
+                <p><strong>Location:</strong> Karnataka, India</p>
+                <p><strong>Residential Address:</strong> Dhulakhed,Vijayapura</p>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        My Bio-data | 2026
+    </footer>
+
+</body>
+</html>
+```

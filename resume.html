@@ -1,0 +1,412 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ambika Pujari | Resume</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #f8f7ff;
+            color: #25213b;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: white;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #7655d8;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin-left: 30px;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #7655d8;
+        }
+
+        .resume {
+            max-width: 950px;
+            margin: 50px auto;
+            background: white;
+            padding: 45px;
+            border-radius: 15px;
+            box-shadow: 0 10px 35px rgba(70,50,120,0.10);
+        }
+
+        .profile {
+            text-align: center;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #eee9ff;
+        }
+
+        .profile img {
+            width: 160px;
+            height: 190px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center top;
+            border: 5px solid #eee9ff;
+        }
+
+        .profile h1 {
+            margin-top: 15px;
+            font-size: 34px;
+            color: #7655d8;
+        }
+
+        .profile h3 {
+            color: #625b78;
+            margin: 8px 0;
+        }
+
+        .profile p {
+            color: #777;
+            font-size: 14px;
+        }
+
+        section {
+            margin-top: 30px;
+        }
+
+        section h2 {
+            font-size: 21px;
+            color: #7655d8;
+            border-bottom: 2px solid #eee9ff;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+
+        section p, section li {
+            color: #625b78;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skills span {
+            background: #f0ebff;
+            color: #7655d8;
+            padding: 9px 18px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .item {
+            margin-bottom: 18px;
+        }
+
+        .item h3 {
+            color: #333;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        .download {
+            display: block;
+            width: fit-content;
+            margin: 35px auto 0;
+            background: #7655d8;
+            color: white;
+            padding: 13px 28px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .download:hover {
+            background: #5135a7;
+        }
+
+        footer {
+            text-align: center;
+            padding: 22px;
+            background: white;
+            color: #777;
+        }
+
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 10px;
+            }
+
+            .resume {
+                margin: 20px;
+                padding: 25px;
+            }
+
+            .profile img {
+                width: 145px;
+                height: 175px;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            header, footer, .download {
+                display: none;
+            }
+
+            .resume {
+                margin: 0;
+                max-width: 100%;
+                box-shadow: none;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MyIdentity.</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="resume">
+
+    <div class="profile">
+
+        <img src="myphoto.jpg" alt="Ambika Photo">
+
+        <h1>Ambika Pujari</h1>
+
+        <h3>Computer Science Engineering Student</h3>
+
+     <p>
+         Passionate Learner | Web Developer |
+         Problem Solver 
+    </p>
+    </div>
+
+    <section>
+        <h2>Profile Summary</h2>
+        <p>
+            I am a motivated and enthusiastic Computer Science
+            Engineering student currently pursuing my third year
+            of engineering. I have an interest in programming,
+            software development, web technologies and emerging
+            technologies. I am always eager to learn new skills,
+            explore innovative ideas and improve my technical knowledge.
+        </p>
+    </section>
+
+    <section>
+        <h2>Career Objective</h2>
+        <p>
+            To obtain an opportunity in the IT industry where I can
+            apply my technical knowledge, develop my professional
+            skills and contribute to organizational growth.
+            I aim to become a skilled software professional through
+            continuous learning and practical experience.
+        </p>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+
+        <div class="item">
+            <h3>Bachelor of Engineering (B.E.)</h3>
+            <p>Branch: Computer Science and Engineering</p>
+            <p>University: Visvesvaraya Technological University (VTU)</p>
+            <p>Year: 3rd Year | Semester: 5th Semester</p>
+            <p>Status: Currently Pursuing</p>
+        </div>
+
+        <div class="item">
+            <h3>Pre-University Course (PUC)</h3>
+            <p>Qualification: Higher Secondary Education</p>
+            <p>Board: Karnataka Pre-University Board</p>
+            <p>Result: 95.33%</p>
+            <p>Status: Completed</p>
+        </div>
+
+        <div class="item">
+            <h3>SSLC</h3>
+            <p>Qualification: Secondary School Education</p>
+            <p>Board: Karnataka Secondary Education Board</p>
+            <p>Result: 96.32%</p>
+            <p>Status: Completed</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Technical Skills</h2>
+
+        <div class="skills">
+            <span>C Programming</span>
+            <span>Java</span>
+            <span>Python</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>DBMS</span>
+            <span>SQL</span>
+            <span>Data Structures</span>
+            <span>Web Development</span>
+        </div>
+    </section>
+
+    <section>
+        <h2>Academic Projects</h2>
+
+        <div class="item">
+            <h3>1. Social Network Influence Propagation Analyzer</h3>
+            <p>
+                Developed an algorithm-based project to analyze
+                direct and indirect connections between users in
+                a social network using graphs and Warshall's algorithm.
+            </p>
+            <p><strong>Technologies:</strong> C, HTML, CSS</p>
+        </div>
+
+        <div class="item">
+            <h3>2. Offline Ration Distribution Tracker</h3>
+            <p>
+                Designed an offline-first system to manage ration
+                distribution records, customer details and synchronize
+                stored data when internet connectivity becomes available.
+            </p>
+            <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+        </div>
+
+        <div class="item">
+            <h3>3. Smart Attendance System</h3>
+            <p>
+                A database management project designed to maintain
+                student attendance records and organize attendance
+                information efficiently.
+            </p>
+            <p><strong>Technology:</strong> MySQL</p>
+        </div>
+
+        <div class="item">
+            <h3>4. ATM Machine Simulation</h3>
+            <p>
+                Developed a Java-based ATM Machine simulation that
+                allows users to perform basic banking operations
+                such as balance enquiry, cash withdrawal and deposit.
+            </p>
+            <p><strong>Technology:</strong> Java</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Certifications and Courses</h2>
+
+        <div class="item">
+            <h3>Infosys Certifications</h3>
+            <ul>
+                <li>Basics of Python</li>
+                <li>Java for Beginners</li>
+                <li>Cyber Security</li>
+            </ul>
+        </div>
+
+        <div class="item">
+            <h3>Simplilearn SkillUp Certifications</h3>
+            <ul>
+                <li>Introduction to AI and Data Science</li>
+                <li>Algorithms in Python</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Soft Skills</h2>
+        <ul>
+            <li>Communication Skills</li>
+            <li>Teamwork and Collaboration</li>
+            <li>Problem Solving</li>
+            <li>Time Management</li>
+            <li>Quick Learning</li>
+            <li>Adaptability</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Personal Strengths</h2>
+        <ul>
+            <li>Self-Motivated and Dedicated</li>
+            <li>Positive Attitude</li>
+            <li>Willingness to Learn New Technologies</li>
+            <li>Hardworking and Responsible</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Languages Known</h2>
+
+        <div class="skills">
+            <span>Kannada</span>
+            <span>English</span>
+            <span>Hindi</span>
+        </div>
+    </section>
+
+    <section>
+        <h2>Contact Information</h2>
+        <p>Email: ambikapujari@gmail.com</p>
+        <p>Phone: 9353754407r</p>
+        <p>Location: vijayapur,Karnataka, India</p>
+    </section>
+
+    <a href="#" class="download"
+       onclick="window.print(); return false;">
+       Download / Print Resume ↓
+    </a>
+
+</div>
+
+<footer>
+    © 2026 MyIdentity. All Rights Reserved.
+</footer>
+
+</body>
+</html>
+```

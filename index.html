@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ambika | MyIdentity</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #f8f7ff;
+            color: #25213b;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: white;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #7655d8;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin-left: 30px;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #7655d8;
+        }
+
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 10%;
+            gap: 50px;
+        }
+
+        .content {
+            max-width: 550px;
+        }
+
+        .tag {
+            color: #7655d8;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 55px;
+            line-height: 1.2;
+            margin-bottom: 15px;
+        }
+
+        h1 span {
+            color: #7655d8;
+        }
+
+        h2 {
+            font-size: 23px;
+            color: #625b78;
+            margin-bottom: 20px;
+        }
+
+        .description {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #696579;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #7655d8;
+            color: white;
+            padding: 14px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #5135a7;
+            transform: translateY(-3px);
+        }
+
+        /* UPDATED PHOTO SETTINGS */
+        .profile-circle {
+            width: 340px;
+            height: 450px;
+            border-radius: 180px 180px 30px 30px;
+            overflow: hidden;
+            border: 8px solid white;
+            box-shadow: 0 15px 40px rgba(70, 50, 120, 0.15);
+            flex-shrink: 0;
+        }
+
+        .profile-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+            display: block;
+        }
+
+        footer {
+            text-align: center;
+            padding: 22px;
+            color: #777;
+            background: white;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 10px;
+            }
+
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding: 40px 7%;
+            }
+
+            h1 {
+                font-size: 40px;
+            }
+
+            .profile-circle {
+                width: 260px;
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">MyIdentity.</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="biodata.html">Bio-data</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+
+        <div class="content">
+            <p class="tag">WELCOME TO MyIdentity</p>
+
+            <h1>Hello, I'm <span>Ambika</span></h1>
+
+            <h2>Computer Science Engineering Student</h2>
+
+            <p class="description">
+                I am a passionate CSE student interested in technology,
+                programming, and web development. I enjoy learning new
+                skills and creating simple, creative digital experiences.
+            </p>
+
+            <a href="resume.html" class="btn">Explore My Resume →</a>
+        </div>
+
+        <div class="profile-circle">
+            <img src="myphoto.jpg" alt="Ambika Profile Photo">
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 MyIdentity. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
