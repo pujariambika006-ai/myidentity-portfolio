@@ -2,239 +2,417 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Ambika | Bio-data</title>
+<title>Ambika Pujari | Bio-data</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', sans-serif;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
 
-        body {
-            background: #f8f7ff;
-            color: #25213b;
-        }
+body {
+    background: #e9e7f1;
+    color: #333;
+    padding: 25px 10px;
+}
 
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 25px 8%;
-            background: white;
-        }
+/* Navigation */
 
-        .logo {
-            font-size: 25px;
-            font-weight: bold;
-            color: #7655d8;
-        }
+header {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
-        nav a {
-            text-decoration: none;
-            color: #333;
-            margin-left: 25px;
-            font-weight: 600;
-        }
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #7655d8;
+}
 
-        nav a:hover {
-            color: #7655d8;
-        }
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 15px;
+    font-weight: bold;
+}
 
-        .container {
-            max-width: 850px;
-            margin: 45px auto;
-            padding: 40px;
-            background: white;
-            border-radius: 15px;
-            box-shadow: 0 10px 35px rgba(70,50,120,0.10);
-        }
+nav a:hover {
+    color: #7655d8;
+}
 
-        h1 {
-            text-align: center;
-            color: #7655d8;
-            font-size: 32px;
-            margin-bottom: 30px;
-        }
+/* Bio-data Document */
 
-        .profile {
-            text-align: center;
-            margin-bottom: 30px;
-        }
+.container {
+    max-width: 850px;
+    margin: 20px auto;
+    background: white;
+    padding: 45px 55px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.12);
+}
 
-        .profile img {
-            width: 160px;
-            height: 190px;
-            border-radius: 50%;
-            object-fit: cover;
-            object-position: center top;
-            border: 5px solid #eee9ff;
-        }
+/* Profile */
 
-        .profile h2 {
-            color: #7655d8;
-            margin-top: 12px;
-        }
+.profile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    border-bottom: 3px solid #7655d8;
+    padding-bottom: 25px;
+}
 
-        .profile p {
-            color: #777;
-            margin-top: 5px;
-        }
+.profile img {
+    width: 145px;
+    height: 165px;
+    object-fit: cover;
+    object-position: center top;
+    border: 4px solid #eee9ff;
+    border-radius: 12px;
+}
 
-        section {
-            margin-top: 30px;
-        }
+.profile h1 {
+    color: #7655d8;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
 
-        section h2 {
-            color: #7655d8;
-            font-size: 21px;
-            border-bottom: 2px solid #eee9ff;
-            padding-bottom: 10px;
-            margin-bottom: 15px;
-        }
+.profile p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.7;
+}
 
-        .details p {
-            padding: 10px 5px;
-            border-bottom: 1px solid #f0edf7;
-            line-height: 1.7;
-            color: #625b78;
-        }
+/* Heading */
 
-        .details strong {
-            display: inline-block;
-            width: 190px;
-            color: #25213b;
-        }
+.main-heading {
+    text-align: center;
+    color: #7655d8;
+    font-size: 23px;
+    margin-bottom: 25px;
+}
 
-        ul {
-            padding-left: 25px;
-            color: #625b78;
-            line-height: 2;
-        }
+/* Sections */
 
-        footer {
-            text-align: center;
-            padding: 22px;
-            background: white;
-            color: #777;
-        }
+section {
+    margin-top: 25px;
+}
 
-        @media(max-width: 768px) {
-            header {
-                flex-direction: column;
-                gap: 20px;
-            }
+section h2 {
+    color: #7655d8;
+    font-size: 19px;
+    border-bottom: 1px solid #dcd3f5;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}
 
-            nav a {
-                margin: 0 8px;
-            }
+/* Details */
 
-            .container {
-                margin: 20px;
-                padding: 25px;
-            }
+.details p {
+    padding: 10px 5px;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #555;
+}
 
-            .details strong {
-                display: block;
-                width: auto;
-            }
+.details strong {
+    display: inline-block;
+    width: 190px;
+    color: #333;
+}
 
-            .profile img {
-                width: 145px;
-                height: 175px;
-            }
-        }
-    </style>
+/* Lists */
+
+ul {
+    padding-left: 22px;
+}
+
+li {
+    color: #555;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* Declaration */
+
+.declaration {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.8;
+}
+
+.signature {
+    margin-top: 20px;
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+/* Button */
+
+.download {
+    display: block;
+    margin: 30px auto 0;
+    background: #7655d8;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.download:hover {
+    background: #5135a7;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+/* Responsive */
+
+@media(max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .container {
+        padding: 25px 18px;
+    }
+
+    .profile {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile img {
+        width: 135px;
+        height: 155px;
+    }
+
+    .details strong {
+        display: block;
+        width: auto;
+    }
+}
+
+/* Print / PDF */
+
+@media print {
+
+    @page {
+        size: A4;
+        margin: 12mm;
+    }
+
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    header, footer, .download {
+        display: none;
+    }
+
+    .container {
+        margin: 0;
+        padding: 0;
+        max-width: 100%;
+        box-shadow: none;
+    }
+
+    section {
+        break-inside: avoid;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <div class="logo">MyIdentity.</div>
+<!-- Navigation -->
 
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="resume.html">Resume</a>
-            <a href="biodata.html">Bio-data</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-    </header>
+<header>
+    <div class="logo">MyIdentity.</div>
 
-    <div class="container">
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
 
-        <h1>MY BIO-DATA</h1>
+<!-- Main Bio-data -->
 
-        <div class="profile">
-            <img src="myphoto.jpg" alt="Ambika Photo">
+<div class="container">
 
-            <h2>Ambika Pujari</h2>
+    <h2 class="main-heading">MY BIO-DATA</h2>
 
-            <p>Computer Science Engineering Student</p>
+    <!-- Profile -->
+
+    <div class="profile">
+
+        <img src="myphoto.jpg" alt="Ambika Photo">
+
+        <div>
+            <h1>Ambika Pujari</h1>
+
+            <p>
+                Personal Bio-data
+            </p>
+
+            <p>
+                Computer Science Engineering Student
+            </p>
         </div>
-
-        <section>
-            <h2>Personal Information</h2>
-
-            <div class="details">
-                <p><strong>Full Name:</strong> Ambika Pujari</p>
-                <p><strong>Date of Birth:</strong> 23/08/2006</p>
-                <p><strong>Gender:</strong> Female</p>
-                <p><strong>Nationality:</strong> Indian</p>
-                <p><strong>Religion:</strong> Hindu Hugar</p>
-                <p><strong>Languages Known:</strong> Kannada, English, Hindi</p>
-                <p><strong>Marital Status:</strong> Unmarried</p>
-            </div>
-        </section>
-
-        <section>
-            <h2>Family Details</h2>
-
-            <div class="details">
-                <p><strong>Father's Name:</strong> Rajendra Pujari</p>
-                <p><strong>Mother's Name:</strong> Jayashree Pujari</p>
-                <p><strong>Siblings:</strong> 1 Brother</p>
-                <p><strong>Brother's Name:</strong> Ujwal Pujari</p>
-            </div>
-        </section>
-
-        <section>
-            <h2>Hobbies</h2>
-            <ul>
-                <li>Drawing</li>
-                <li>Playing Games</li>
-                <li>Listening to Music</li>
-                <li>Learning New Technologies</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Technical Interests</h2>
-            <ul>
-                <li>Programming</li>
-                <li>Web Development</li>
-                <li>Artificial Intelligence</li>
-                <li>Learning New Technologies</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Address</h2>
-
-            <div class="details">
-                <p><strong>Location:</strong> Karnataka, India</p>
-                <p><strong>Residential Address:</strong> Dhulakhed,Vijayapura</p>
-            </div>
-        </section>
 
     </div>
 
-    <footer>
-        My Bio-data | 2026
-    </footer>
+    <!-- Personal Information -->
+
+    <section>
+
+        <h2>Personal Information</h2>
+
+        <div class="details">
+
+            <p><strong>Full Name:</strong> Ambika Pujari</p>
+
+            <p><strong>Date of Birth:</strong> 23/08/2006</p>
+
+            <p><strong>Gender:</strong> Female</p>
+
+            <p><strong>Nationality:</strong> Indian</p>
+
+            <p><strong>Religion:</strong> Hindu Hugar</p>
+
+            <p><strong>Languages Known:</strong> Kannada, English, Hindi</p>
+
+            <p><strong>Marital Status:</strong> Unmarried</p>
+
+        </div>
+
+    </section>
+
+    <!-- Family Details -->
+
+    <section>
+
+        <h2>Family Details</h2>
+
+        <div class="details">
+
+            <p><strong>Father's Name:</strong> Rajendra Ambaji Pujari</p>
+
+            <p><strong>Mother's Name:</strong> Jayashree Rajendra Pujari</p>
+
+            <p><strong>Siblings:</strong> 1 Brother</p>
+
+            <p><strong>Brother's Name:</strong> Ujwal Pujari</p>
+
+        </div>
+
+    </section>
+
+    <!-- Hobbies -->
+
+    <section>
+
+        <h2>Hobbies</h2>
+
+        <ul>
+            <li>Drawing</li>
+            <li>Playing Games</li>
+            <li>Listening to Music</li>
+            <li>Learning New Technologies</li>
+        </ul>
+
+    </section>
+
+    <!-- Technical Interests -->
+
+    <section>
+
+        <h2>Technical Interests</h2>
+
+        <ul>
+            <li>Programming</li>
+            <li>Web Development</li>
+            <li>Artificial Intelligence</li>
+            <li>Learning New Technologies</li>
+        </ul>
+
+    </section>
+
+    <!-- Address -->
+
+    <section>
+
+        <h2>Address</h2>
+
+        <div class="details">
+
+            <p><strong>Location:</strong> Karnataka, India</p>
+
+            <p><strong>Residential Address:</strong> Dhulakhed, Vijayapura</p>
+
+        </div>
+
+    </section>
+
+    <!-- Declaration -->
+
+    <section>
+
+        <h2>Declaration</h2>
+
+        <p class="declaration">
+            I hereby declare that the information provided above
+            is true and correct to the best of my knowledge and belief.
+        </p>
+
+        <div class="signature">
+
+            <p><strong>Place:</strong> Vijayapura, Karnataka</p>
+
+            <p><strong>Name:</strong> Ambika Pujari</p>
+
+        </div>
+
+    </section>
+
+    <!-- Download -->
+
+    <button class="download" onclick="window.print()">
+        Download / Print Bio-data ↓
+    </button>
+
+</div>
+
+<footer>
+    © 2026 MyIdentity. All Rights Reserved.
+</footer>
 
 </body>
 </html>
